@@ -1,0 +1,125 @@
+
+/* ESTILOS GENERALES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f4ef;
+  color: #263238;
+}
+
+/* ENCABEZADO */
+header {
+  background: #123b46;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+header h1 {
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+/* MENU */
+nav {
+  background: #a77b38;
+  padding: 16px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 12px;
+  font-weight: bold;
+}
+
+/* PORTADA */
+.hero {
+  min-height: 400px;
+  background:
+    linear-gradient(#0006, #0006),
+    url("https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1600&q=85")
+    center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 30px;
+}
+
+.hero h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+/* SECCIONES */
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 50px 20px;
+}
+
+section h2 {
+  text-align: center;
+  color: #174b54;
+  margin-bottom: 25px;
+}
+
+.intro {
+  text-align: center;
+  line-height: 1.8;
+  max-width: 850px;
+  margin: auto;
+}
+
+/* DESTINOS */
+.destinos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #0002;
+  border-bottom: 4px solid #b48a45;
+}
+
+.card h3 {
+  color: #174b54;
+  margin-bottom: 12px;
+}
+
+/* PIE DE PAGINA */
+footer {
+  background: #123b46;
+  color: white;
+  text-align: center;
+  padding: 28px;
+  line-height: 1.8;
+}
+
+/* ADAPTACION A CELULARES */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 7px;
+  }
+
+  .hero h2 {
+    font-size: 30px;
+  }
+}
