@@ -1,0 +1,16 @@
+
+title: "Ruta Aymara - Puno"
+description: "Caminos de sabiduría ancestral. Descubre la historia, cultura y patrimonio del altiplano peruano."
+author: "Ruta Aymara"
+lang: es
+timezone: America/Lima
+
+url: "https://julio200026.github.io"
+baseurl: "/ruta-aymara-puno"
+
+markdown: kramdown
+permalink: pretty
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
