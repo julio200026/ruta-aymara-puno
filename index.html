@@ -2,143 +2,214 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ruta Aymara - Puno</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruta Aymara | Puno - Perú</title>
 
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      color: #263238;
-      background: #f5f7f6;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    header {
-      background: #123c46;
-      color: white;
-      text-align: center;
-      padding: 35px 15px;
-    }
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f4ef;
+  color: #263238;
+}
 
-    nav {
-      background: #195b63;
-      padding: 15px;
-      text-align: center;
-    }
+header {
+  background: #123b46;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 10px;
-      font-weight: bold;
-    }
+header h1 {
+  font-size: 32px;
+  letter-spacing: 2px;
+}
 
-    .portada {
-      padding: 70px 20px;
-      text-align: center;
-      background: #dcebe8;
-    }
+header p {
+  margin-top: 10px;
+}
 
-    .portada h2 {
-      font-size: 34px;
-      color: #123c46;
-    }
+nav {
+  background: #a77b38;
+  padding: 16px;
+  text-align: center;
+}
 
-    section {
-      max-width: 1000px;
-      margin: auto;
-      padding: 35px 20px;
-    }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 12px;
+  font-weight: bold;
+}
 
-    .destinos {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
+.hero {
+  min-height: 400px;
+  background:
+    linear-gradient(#0006, #0006),
+    url("https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1600&q=85")
+    center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 30px;
+}
 
-    .destino {
-      background: white;
-      padding: 22px;
-      border-radius: 10px;
-      box-shadow: 0 2px 8px #00000015;
-    }
+.hero h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
 
-    footer {
-      background: #123c46;
-      color: white;
-      text-align: center;
-      padding: 22px;
-    }
-  </style>
+.hero p {
+  font-size: 19px;
+  max-width: 650px;
+  line-height: 1.6;
+}
+
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 50px 20px;
+}
+
+section h2 {
+  text-align: center;
+  color: #174b54;
+  margin-bottom: 25px;
+}
+
+.intro {
+  text-align: center;
+  line-height: 1.8;
+  max-width: 850px;
+  margin: auto;
+}
+
+.destinos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #0002;
+  border-bottom: 4px solid #b48a45;
+}
+
+.card h3 {
+  color: #174b54;
+  margin-bottom: 12px;
+}
+
+.card p {
+  line-height: 1.6;
+}
+
+footer {
+  background: #123b46;
+  color: white;
+  text-align: center;
+  padding: 28px;
+  line-height: 1.8;
+}
+
+@media(max-width: 600px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 7px;
+  }
+
+  .hero h2 {
+    font-size: 30px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h1>RUTA AYMARA - PUNO</h1>
-    <p>Caminos de sabiduría ancestral</p>
-  </header>
+<header>
+  <h1>RUTA AYMARA</h1>
+  <p>Caminos de sabiduría ancestral</p>
+  <p>Puno - Perú</p>
+</header>
 
-  <nav>
-    <a href="#inicio">Inicio</a>
-    <a href="#historia">Historia</a>
-    <a href="#destinos">Destinos</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#historia">Historia</a>
+  <a href="#destinos">Destinos</a>
+  <a href="#contacto">Contacto</a>
+</nav>
 
-  <div class="portada" id="inicio">
+<div class="hero" id="inicio">
+  <div>
     <h2>Descubre la Ruta Aymara</h2>
-    <p>Un viaje por la historia, cultura y patrimonio ancestral del altiplano peruano.</p>
+    <p>Una experiencia cultural por la historia,
+    los paisajes y el patrimonio ancestral del altiplano.</p>
   </div>
+</div>
 
-  <section id="historia">
-    <h2>Nuestra ruta cultural</h2>
-    <p>
-      La Ruta Aymara nos invita a conocer las tradiciones,
-      arquitectura ancestral, paisajes y riqueza cultural
-      de los pueblos del sur de Puno.
-    </p>
-  </section>
+<section id="historia">
+  <h2>Una ruta llena de historia y cultura</h2>
+  <p class="intro">
+    La Ruta Aymara nos invita a descubrir la riqueza cultural
+    del sur de Puno, conocer sus pueblos, sus expresiones
+    culturales y los testimonios de antiguas civilizaciones.
+  </p>
+</section>
 
-  <section id="destinos">
-    <h2>Destinos turísticos</h2>
+<section id="destinos">
+  <h2>Nuestros destinos turísticos</h2>
 
-    <div class="destinos">
-      <div class="destino">
-        <h3>Chucuito</h3>
-        <p>Historia, arquitectura y tradición aymara.</p>
-      </div>
+  <div class="destinos">
 
-      <div class="destino">
-        <h3>Molloco</h3>
-        <p>Conoce su patrimonio arqueológico.</p>
-      </div>
-
-      <div class="destino">
-        <h3>Ácora</h3>
-        <p>Tradiciones y paisajes del altiplano.</p>
-      </div>
-
-      <div class="destino">
-        <h3>Aramu Muru</h3>
-        <p>Un lugar de gran interés cultural y paisajístico.</p>
-      </div>
-
-      <div class="destino">
-        <h3>Juli</h3>
-        <p>Templos coloniales e historia cultural.</p>
-      </div>
+    <div class="card">
+      <h3>Chucuito</h3>
+      <p>Tradición, arquitectura e historia del mundo aymara.</p>
     </div>
-  </section>
 
-  <footer id="contacto">
-    <p>Ruta Aymara - Puno, Perú</p>
-    <p>Patrimonio, cultura e identidad.</p>
-  </footer>
+    <div class="card">
+      <h3>Molloco</h3>
+      <p>Patrimonio arqueológico y memoria ancestral.</p>
+    </div>
+
+    <div class="card">
+      <h3>Ácora</h3>
+      <p>Paisajes altiplánicos y cultura viva.</p>
+    </div>
+
+    <div class="card">
+      <h3>Aramu Muru</h3>
+      <p>Un espacio de interés cultural y paisajístico.</p>
+    </div>
+
+    <div class="card">
+      <h3>Juli</h3>
+      <p>Historia religiosa, arquitectura y patrimonio cultural.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer id="contacto">
+  <h3>RUTA AYMARA - PUNO</h3>
+  <p>Cultura, historia y patrimonio del altiplano peruano.</p>
+  <p>© 2026 Ruta Aymara. Todos los derechos reservados.</p>
+</footer>
 
 </body>
 </html>
