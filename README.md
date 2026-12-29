@@ -1,4 +1,4 @@
-# Ruta Aymara - Puno
+# Bienvenidos
 
-Página web turística de la Ruta Aymara.
-Puno, Perú.
+Descubre la Ruta Aymara de Puno, Perú.
+Un recorrido por nuestra historia, cultura y patrimonio ancestral.
